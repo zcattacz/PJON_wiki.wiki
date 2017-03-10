@@ -1,2 +1,2 @@
 ****Welcome to the PJON_wiki wiki!
-[gooo](../blob/maste/home.md)
+[gooo](../blob/master/home.md)
